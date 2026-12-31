@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "tools",
+ "pattern": [
+  " MM",
+  " SM",
+  "S  "
+ ],
+ "key": {
+  "M": "minecraft:gold_ingot",
+  "S": "minecraft:stick"
+ },
+ "result": {
+  "id": "kani_building_staffs:golden_staff",
+  "count": 1
+ }
+}

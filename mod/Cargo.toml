@@ -1,0 +1,12 @@
+[package]
+name = "kani_building_staffs"
+version = "0.1.0"
+edition = "2024"
+authors = ["TheRealKANi <https://github.com/therealkani>"]
+license = "MIT"
+publish = false
+description = "KANi Building Staffs: Horizon native mod (history/design.md)"
+
+[dependencies]
+# Det pinnede SDK's API-crate. .horizon/ er ikke i git; `cargo horizon-mod` henter det signerede SDK dertil.
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }

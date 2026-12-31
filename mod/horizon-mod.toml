@@ -1,0 +1,23 @@
+id = "kani_building_staffs"
+name = "KANi Building Staffs"
+version = "1.0.0"
+description = """Building staffs: right-click a block face and the staff extends the connected surface of matching
+blocks by one layer, using blocks from your inventory. Seven tiers from wood to netherite plus a creative staff, with
+durability, undo (/kbs undo) and respect for KANi Permissions' zones and claims."""
+authors = ["TheRealKANi"]
+license = "MIT"
+credits = "TheRealKANi (https://github.com/therealkani). Ideas from Staff of Building and Building Wands (no code)."
+homepage = "https://github.com/therealkani"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+
+# Valgfri: moddet virker uden dem; order = none, så rækkefølgen mellem modsene er som før.
+[dependencies]
+kani_permissions = { version = ">=1.0.0, <2.0.0", optional = true, order = "none", reason = "The staffs respect zones and claims", url = "https://github.com/TheRealKANi/kaniPermissions" }
+
+[native]
+game = "26.4.1"
+# Horizon 0ee5716
+horizon = "0ee5716f88bfaa425dfff7755b64244b5e99f17d"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"

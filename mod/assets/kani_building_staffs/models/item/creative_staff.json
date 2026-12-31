@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/handheld",
+ "textures": {
+  "layer0": "kani_building_staffs:item/creative_staff"
+ }
+}

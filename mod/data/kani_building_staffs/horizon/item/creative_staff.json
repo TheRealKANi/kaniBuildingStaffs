@@ -1,0 +1,16 @@
+{
+ "template": "minecraft:stick",
+ "max_stack_size": 1,
+ "rarity": "epic",
+ "components": {
+  "minecraft:attribute_modifiers": [
+   {
+    "type": "minecraft:block_interaction_range",
+    "id": "kani_building_staffs:creative_reach",
+    "amount": 59.5,
+    "operation": "add_value",
+    "slot": "hand"
+   }
+  ]
+ }
+}

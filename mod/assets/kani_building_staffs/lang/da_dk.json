@@ -1,0 +1,12 @@
+{
+ "item.kani_building_staffs.creative_leveling_staff": "Kreativ nivelleringsstav",
+ "item.kani_building_staffs.creative_staff": "Kreativ byggestav",
+ "item.kani_building_staffs.diamond_staff": "Byggestav af diamant",
+ "item.kani_building_staffs.golden_staff": "Byggestav af guld",
+ "item.kani_building_staffs.iron_staff": "Byggestav af jern",
+ "item.kani_building_staffs.netherite_staff": "Byggestav af netherite",
+ "item.kani_building_staffs.stone_staff": "Byggestav af sten",
+ "item.kani_building_staffs.wooden_staff": "Byggestav af træ",
+ "itemGroup.kani_building_staffs.staffs": "KANi Building Staffs",
+ "key.kani_building_staffs.undo": "Fortryd sidste placering med stav"
+}

@@ -1,0 +1,12 @@
+{
+ "item.kani_building_staffs.creative_leveling_staff": "Creative Leveling Staff",
+ "item.kani_building_staffs.creative_staff": "Creative Building Staff",
+ "item.kani_building_staffs.diamond_staff": "Diamond Building Staff",
+ "item.kani_building_staffs.golden_staff": "Golden Building Staff",
+ "item.kani_building_staffs.iron_staff": "Iron Building Staff",
+ "item.kani_building_staffs.netherite_staff": "Netherite Building Staff",
+ "item.kani_building_staffs.stone_staff": "Stone Building Staff",
+ "item.kani_building_staffs.wooden_staff": "Wooden Building Staff",
+ "itemGroup.kani_building_staffs.staffs": "KANi Building Staffs",
+ "key.kani_building_staffs.undo": "Undo last staff placement"
+}

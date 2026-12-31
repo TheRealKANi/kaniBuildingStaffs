@@ -1,0 +1,10 @@
+{
+ "type": "minecraft:smithing_transform",
+ "template": "minecraft:netherite_upgrade_smithing_template",
+ "base": "kani_building_staffs:diamond_staff",
+ "addition": "minecraft:netherite_ingot",
+ "result": {
+  "id": "kani_building_staffs:netherite_staff",
+  "count": 1
+ }
+}

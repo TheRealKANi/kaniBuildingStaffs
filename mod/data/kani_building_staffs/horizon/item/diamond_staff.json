@@ -1,0 +1,16 @@
+{
+ "template": "minecraft:stick",
+ "max_stack_size": 1,
+ "components": {
+  "minecraft:attribute_modifiers": [
+   {
+    "type": "minecraft:block_interaction_range",
+    "id": "kani_building_staffs:diamond_reach",
+    "amount": 27.5,
+    "operation": "add_value",
+    "slot": "hand"
+   }
+  ],
+  "minecraft:max_damage": 1536
+ }
+}

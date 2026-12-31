@@ -1,0 +1,14 @@
+{
+ "title": "itemGroup.kani_building_staffs.staffs",
+ "icon": "kani_building_staffs:diamond_staff",
+ "items": [
+  "kani_building_staffs:wooden_staff",
+  "kani_building_staffs:stone_staff",
+  "kani_building_staffs:iron_staff",
+  "kani_building_staffs:golden_staff",
+  "kani_building_staffs:diamond_staff",
+  "kani_building_staffs:netherite_staff",
+  "kani_building_staffs:creative_staff",
+  "kani_building_staffs:creative_leveling_staff"
+ ]
+}

@@ -1,0 +1,19 @@
+name = "KANi Building Staffs"
+summary = "Building staffs from wood to netherite: extend surfaces with a preview and undo, and a creative leveling staff."
+description = """
+**Building staffs** from wood to netherite. Right-click a block face and the staff adds a layer in front of the
+connected surface of identical blocks, as exact copies (stairs, slabs and logs keep their direction).
+
+- Seven staffs: from 4 blocks per click (wooden) to 64 (netherite) and 128 (creative), with reach from 8 to 64.
+- A cyan preview of every block the staff would place, and `Ctrl+Z` (or `/kbs undo`) to undo the last placements.
+- In survival each block comes from your inventory and costs durability.
+- The creative leveling staff removes the exposed layer of a hill or a forest, up to 1,024 blocks per click.
+- Respects spawn, the world border, and zones and claims with KANi Permissions.
+- An in-game manual in English and Danish.
+
+**Vibe-coded.** The KANi mods are made by TheRealKANi together with Claude, an AI from Anthropic. TheRealKANi
+decides what gets built and tests it in the game, and Claude writes most of the code. The design and every decision
+are in [history/](https://github.com/TheRealKANi/kaniBuildingStaffs/tree/main/history).
+"""
+authors = ["TheRealKANi"]
+license = "MIT"
